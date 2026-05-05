@@ -1,0 +1,14 @@
+C:\Users\brufi\OneDrive\Documents\TRO\bin\Debug\net10.0\TRO.exe
+C:\Users\brufi\OneDrive\Documents\TRO\bin\Debug\net10.0\TRO.deps.json
+C:\Users\brufi\OneDrive\Documents\TRO\bin\Debug\net10.0\TRO.runtimeconfig.json
+C:\Users\brufi\OneDrive\Documents\TRO\bin\Debug\net10.0\TRO.dll
+C:\Users\brufi\OneDrive\Documents\TRO\bin\Debug\net10.0\TRO.pdb
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\TRO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\TRO.AssemblyInfoInputs.cache
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\TRO.AssemblyInfo.cs
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\TRO.csproj.CoreCompileInputs.cache
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\TRO.dll
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\refint\TRO.dll
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\TRO.pdb
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\TRO.genruntimeconfig.cache
+C:\Users\brufi\OneDrive\Documents\TRO\obj\Debug\net10.0\ref\TRO.dll
